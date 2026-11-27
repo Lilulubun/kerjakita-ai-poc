@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+export EVIDENCEFLOW_HOST=0.0.0.0
+export EVIDENCEFLOW_PORT="${PORT:?PORT is required}"
+exec python3 server.py
